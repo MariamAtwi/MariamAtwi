@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=180&section=header&text=Mariam%20Atwi&fontSize=52&fontColor=E2E8F0&fontAlignY=42&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descSize=17&descAlignY=65&descColor=38BDF8" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=180&section=header&text=Mariam%20Atwi&fontSize=52&fontColor=E2E8F0&fontAlignY=42&desc=Computer%20Science%20Student%20%7C%20" />
 </p>
 
 <p align="center">
