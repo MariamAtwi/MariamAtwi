@@ -16,7 +16,6 @@ Computer Science student passionate about software development, problem-solving,
 I enjoy turning ideas into practical applications, exploring modern technologies, and building projects that combine creativity with technical skills.
 
 - 🎓 Computer Science Student
-- 💻 Interested in Full-Stack Development
 - 🌱 Continuously learning and improving
 - 🤝 Open to collaboration and new opportunities
 
